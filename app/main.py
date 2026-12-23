@@ -4,7 +4,7 @@ def get_message():
 
 
 def get_status():
-    return "Application is running"
+    return "Application is broken"
 
 
 if __name__ == "__main__":
